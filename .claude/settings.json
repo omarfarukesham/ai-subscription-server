@@ -1,0 +1,8 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(rm -rf \"c:/Users/USER/Desktop/subscription-ai/subscription-server/src\" \"c:/Users/USER/Desktop/subscription-ai/subscription-server/dist\" \"c:/Users/USER/Desktop/subscription-ai/subscription-server/tsconfig.json\")",
+      "Bash(mkdir -p \"c:/Users/USER/Desktop/subscription-ai/subscription-server/src/config\" \"c:/Users/USER/Desktop/subscription-ai/subscription-server/src/models\" \"c:/Users/USER/Desktop/subscription-ai/subscription-server/src/controllers\" \"c:/Users/USER/Desktop/subscription-ai/subscription-server/src/routes\" \"c:/Users/USER/Desktop/subscription-ai/subscription-server/src/middleware\" \"c:/Users/USER/Desktop/subscription-ai/subscription-server/src/services\" \"c:/Users/USER/Desktop/subscription-ai/subscription-server/src/utils\" \"c:/Users/USER/Desktop/subscription-ai/subscription-server/src/seed\")"
+    ]
+  }
+}
